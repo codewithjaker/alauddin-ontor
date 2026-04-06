@@ -6,7 +6,9 @@ import {
   FaInstagram,
   FaLinkedinIn,
   FaWhatsapp,
+  FaGithub,
 } from "react-icons/fa";
+
 
 export interface ContactMethod {
   id: string;
@@ -58,14 +60,14 @@ export const contactMethods: ContactMethod[] = [
 ];
 
 export const socialLinks: SocialLink[] = [
-  {
-    id: "1",
-    label: "YouTube",
-    icon: FaYoutube,
-    href: "https://youtube.com/@shishir",
-    color: "red",
-    hoverColor: "red",
-  },
+  // {
+  //   id: "1",
+  //   label: "YouTube",
+  //   icon: FaYoutube,
+  //   href: "https://youtube.com/@shishir",
+  //   color: "red",
+  //   hoverColor: "red",
+  // },
   {
     id: "2",
     label: "Instagram",
@@ -74,19 +76,27 @@ export const socialLinks: SocialLink[] = [
     color: "pink",
     hoverColor: "pink",
   },
-  {
-    id: "3",
-    label: "LinkedIn",
-    icon: FaLinkedinIn,
-    href: "https://linkedin.com/in/shishir",
-    color: "blue",
-    hoverColor: "blue",
-  },
+  // {
+  //   id: "3",
+  //   label: "LinkedIn",
+  //   icon: FaLinkedinIn,
+  //   href: "https://linkedin.com/in/shishir",
+  //   color: "blue",
+  //   hoverColor: "blue",
+  // },
   {
     id: "4",
     label: "Facebook",
     icon: FaFacebookF,
     href: "https://www.facebook.com/Ontorkhan07",
+    color: "blue",
+    hoverColor: "blue",
+  },
+   {
+    id: "5",
+    label: "Github",
+    icon: FaGithub,
+    href: "https://github.com/ontor07",
     color: "blue",
     hoverColor: "blue",
   },

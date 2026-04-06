@@ -8,9 +8,9 @@ export default function HomeSection() {
 
   return (
     <section id="home" className="relative min-h-[85vh] flex items-start justify-center pt-10 md:pt-16 lg:pt-20 overflow-hidden">
-      {/* Background blurs */}
-      <div className="absolute top-1/4 left-1/4 w-[300px] md:w-[400px] h-[300px] md:h-[400px] bg-purple-600/10 blur-[100px] md:blur-[120px] rounded-full animate-pulse" />
-      <div className="absolute bottom-1/4 right-1/4 w-[300px] md:w-[400px] h-[300px] md:h-[400px] bg-blue-600/10 blur-[100px] md:blur-[120px] rounded-full [animation-delay:2s] animate-pulse" />
+      {/* Background blurs with new green accents */}
+      <div className="absolute top-1/4 left-1/4 w-[300px] md:w-[400px] h-[300px] md:h-[400px] bg-[#b1ff8f]/20 blur-[100px] md:blur-[120px] rounded-full animate-pulse" />
+      <div className="absolute bottom-1/4 right-1/4 w-[300px] md:w-[400px] h-[300px] md:h-[400px] bg-[#01a603]/20 blur-[100px] md:blur-[120px] rounded-full [animation-delay:2s] animate-pulse" />
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col items-center text-center">
@@ -44,8 +44,8 @@ export default function HomeSection() {
                 className={cn(
                   "w-full sm:w-auto px-10 py-5 font-brand font-black text-base md:text-lg uppercase tracking-wider rounded-xl transition-all active:scale-95 flex items-center justify-center",
                   btn.primary
-                    ? "bg-white text-black hover:bg-purple-600 hover:text-white hover:scale-105 shadow-2xl shadow-white/5"
-                    : "bg-transparent border border-white/20 text-white hover:border-purple-500 hover:bg-white/5"
+                    ? "bg-white text-black hover:bg-[#01a603] hover:text-white hover:scale-105 shadow-2xl shadow-white/5"
+                    : "bg-transparent border border-white/20 text-white hover:border-[#b1ff8f] hover:bg-white/5"
                 )}
               >
                 {btn.label}
@@ -103,7 +103,7 @@ export default function HomeSection() {
                   className={cn(
                     "w-8 md:w-10 h-0.5 md:h-1 rounded-full transition-all duration-1000",
                     i < efficiencyRating
-                      ? "bg-purple-600 shadow-[0_0_10px_rgba(147,51,234,0.4)]"
+                      ? "bg-[#01a603] shadow-[0_0_10px_rgba(1,166,3,0.4)]"
                       : "bg-white/5"
                   )}
                   style={{ transitionDelay: `${100 + i * 100}ms` }}
@@ -113,8 +113,8 @@ export default function HomeSection() {
           </div>
           <div className="flex flex-col items-center sm:items-end w-full sm:w-auto">
             <span className="text-[7px] text-gray-700 font-bold uppercase tracking-[0.3em] mb-0.5">Status</span>
-            <span className="text-[8px] md:text-[9px] text-green-500 font-mono-tech font-bold uppercase tracking-widest flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
+            <span className="text-[8px] md:text-[9px] text-[#b1ff8f] font-mono-tech font-bold uppercase tracking-widest flex items-center gap-2">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#b1ff8f] animate-pulse" />
               {status}
             </span>
           </div>

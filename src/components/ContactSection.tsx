@@ -31,7 +31,7 @@ export default function ContactSection() {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Let's <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">Collaborate</span>
+            Let's <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#01a603] to-[#b1ff8f]">Collaborate</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto">
             Have a project in mind? I'm always excited to hear about new ideas and opportunities.
@@ -53,18 +53,18 @@ export default function ContactSection() {
                     rel="noopener noreferrer"
                     className={cn(
                       "flex items-center gap-5 p-5 rounded-2xl bg-white/[0.02] border border-white/5",
-                      "hover:bg-white/[0.05] transition-all duration-300 group"
+                      "hover:bg-[#01a603]/10 transition-all duration-300 group"
                     )}
                   >
                     <div className={cn(
-                      "w-14 h-14 rounded-xl flex items-center justify-center text-2xl",
-                      `bg-${method.color}-600/20 text-${method.color}-400`,
-                      `group-hover:bg-${method.color}-600 group-hover:text-white transition-all duration-300`
+                      "w-14 h-14 rounded-xl flex items-center justify-center text-2xl transition-all duration-300",
+                      "bg-[#01a603]/20 text-[#b1ff8f]",
+                      "group-hover:bg-[#01a603] group-hover:text-white"
                     )}>
                       <Icon />
                     </div>
                     <div>
-                      <h4 className="font-semibold text-white group-hover:text-purple-400 transition-colors">
+                      <h4 className="font-semibold text-white group-hover:text-[#01a603] transition-colors">
                         {method.label}
                       </h4>
                       <p className="text-gray-400 text-sm mt-1">{method.value}</p>
@@ -88,7 +88,8 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       className={cn(
                         "w-12 h-12 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-center text-xl",
-                        `hover:bg-${link.color}-600 hover:text-white hover:scale-110 transition-all duration-300`
+                        "hover:bg-[#01a603] hover:text-white hover:scale-110 transition-all duration-300",
+                        "text-gray-400"
                       )}
                       aria-label={link.label}
                     >
@@ -102,7 +103,7 @@ export default function ContactSection() {
 
           {/* Right: Form */}
           <div className="bg-white/[0.02] backdrop-blur-sm border border-white/5 rounded-3xl p-8 shadow-2xl">
-            <h3 className="text-2xl font-bold mb-6">Send a message</h3>
+            <h3 className="text-2xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-[#01a603] to-[#b1ff8f]">Send a message</h3>
             <form onSubmit={handleSubmit} className="space-y-5">
               <div className="grid md:grid-cols-2 gap-5">
                 <div>
@@ -116,7 +117,7 @@ export default function ContactSection() {
                     onChange={handleChange}
                     required
                     placeholder="John Doe"
-                    className="bg-black/50 border-white/10 focus:border-purple-500 h-12"
+                    className="bg-black/50 border-white/10 focus:border-[#01a603] focus:ring-[#01a603]/20 h-12"
                   />
                 </div>
                 <div>
@@ -131,7 +132,7 @@ export default function ContactSection() {
                     onChange={handleChange}
                     required
                     placeholder="john@example.com"
-                    className="bg-black/50 border-white/10 focus:border-purple-500 h-12"
+                    className="bg-black/50 border-white/10 focus:border-[#01a603] focus:ring-[#01a603]/20 h-12"
                   />
                 </div>
               </div>
@@ -147,7 +148,7 @@ export default function ContactSection() {
                   onChange={handleChange}
                   required
                   placeholder="What's this about?"
-                  className="bg-black/50 border-white/10 focus:border-purple-500 h-12"
+                  className="bg-black/50 border-white/10 focus:border-[#01a603] focus:ring-[#01a603]/20 h-12"
                 />
               </div>
 
@@ -163,13 +164,13 @@ export default function ContactSection() {
                   required
                   rows={5}
                   placeholder="Tell me about your project..."
-                  className="bg-black/50 border-white/10 focus:border-purple-500 resize-none"
+                  className="bg-black/50 border-white/10 focus:border-[#01a603] focus:ring-[#01a603]/20 resize-none"
                 />
               </div>
 
               <Button
                 type="submit"
-                className="w-full h-12 text-base font-semibold bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white border-0"
+                className="w-full h-12 text-base font-semibold bg-gradient-to-r from-[#01a603] to-[#b1ff8f] hover:from-[#01a603]/80 hover:to-[#b1ff8f]/80 text-white border-0"
               >
                 Send Message
                 <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">

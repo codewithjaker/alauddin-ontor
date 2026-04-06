@@ -82,7 +82,7 @@ export default function WorkSection() {
           <div className="w-full lg:w-auto">
             <h2 className="text-4xl sm:text-6xl md:text-7xl font-brand font-black mb-6 sm:mb-8 tracking-tighter leading-[0.9] sm:leading-none">
               Selected <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#01a603] to-[#b1ff8f]">
                 Masterpieces
               </span>
             </h2>
@@ -100,8 +100,8 @@ export default function WorkSection() {
                 className={cn(
                   "px-4 sm:px-8 py-2 sm:py-3 rounded-full text-[8px] sm:text-[10px] font-black uppercase tracking-[0.2em] sm:tracking-[0.3em] transition-all duration-500 border-2",
                   activeCategory === cat
-                    ? "bg-purple-600 text-white border-purple-500 shadow-[0_0_30px_rgba(168,85,247,0.4)] scale-105 z-10"
-                    : "bg-black/40 text-gray-500 border-white/10 hover:border-white/30 hover:text-white"
+                    ? "bg-[#01a603] text-white border-[#01a603] shadow-[0_0_30px_rgba(1,166,3,0.4)] scale-105 z-10"
+                    : "bg-black/40 text-gray-500 border-white/10 hover:border-[#b1ff8f]/50 hover:text-white"
                 )}
               >
                 {cat}
@@ -115,7 +115,7 @@ export default function WorkSection() {
           {filteredProjects.map((project) => (
             <div
               key={project.id}
-              className="group relative flex flex-col h-full bg-[#0d0d0d] rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden border border-white/5 hover:border-purple-500/50 transition-all duration-500 cursor-pointer"
+              className="group relative flex flex-col h-full bg-[#0d0d0d] rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden border border-white/5 hover:border-[#01a603]/50 transition-all duration-500 cursor-pointer"
             >
               <div className="relative aspect-video overflow-hidden bg-[#111]">
                 <Image
@@ -126,7 +126,7 @@ export default function WorkSection() {
                   className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale-[20%] group-hover:grayscale-0"
                 />
                 <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <div className="w-12 h-12 md:w-16 md:h-16 bg-purple-600 rounded-full flex items-center justify-center text-white transform scale-75 group-hover:scale-100 transition-transform duration-500">
+                  <div className="w-12 h-12 md:w-16 md:h-16 bg-[#01a603] rounded-full flex items-center justify-center text-white transform scale-75 group-hover:scale-100 transition-transform duration-500">
                     <svg className="w-6 h-6 md:w-8 md:h-8 ml-1" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M8 5v14l11-7z" />
                     </svg>
@@ -134,10 +134,10 @@ export default function WorkSection() {
                 </div>
               </div>
               <div className="p-6 md:p-8 flex flex-col flex-grow">
-                <span className="text-[8px] md:text-[9px] font-mono-tech uppercase tracking-[0.4em] text-purple-500 font-bold mb-3">
+                <span className="text-[8px] md:text-[9px] font-mono-tech uppercase tracking-[0.4em] text-[#01a603] font-bold mb-3">
                   {project.category}
                 </span>
-                <h3 className="text-xl md:text-2xl font-brand font-black mb-4 group-hover:text-purple-400 transition-colors">
+                <h3 className="text-xl md:text-2xl font-brand font-black mb-4 group-hover:text-[#01a603] transition-colors">
                   {project.title}
                 </h3>
                 <p className="text-gray-500 text-xs sm:text-sm leading-relaxed mb-6 line-clamp-2">
@@ -145,7 +145,7 @@ export default function WorkSection() {
                 </p>
                 <div className="mt-auto flex items-center justify-between text-[8px] md:text-[10px] font-mono-tech uppercase tracking-widest text-gray-600">
                   <span>Production ready</span>
-                  <span className="text-purple-500">View Project _</span>
+                  <span className="text-[#b1ff8f]">View Project _</span>
                 </div>
               </div>
             </div>

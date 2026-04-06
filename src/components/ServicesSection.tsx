@@ -63,12 +63,12 @@ export default function ServicesSection() {
     >
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-20">
-          <span className="inline-block px-4 py-1 bg-purple-600/10 border border-purple-500/20 rounded-full text-purple-400 text-xs font-bold uppercase tracking-widest mb-4">
+          <span className="inline-block px-4 py-1 bg-[#01a603]/10 border border-[#01a603]/20 rounded-full text-[#01a603] text-xs font-bold uppercase tracking-widest mb-4">
             Expertise & Solutions
           </span>
           <h2 className="text-5xl md:text-6xl font-bebas tracking-wider mb-6">
             Professional{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#01a603] to-[#b1ff8f]">
               Post-Production
             </span>
           </h2>
@@ -84,11 +84,11 @@ export default function ServicesSection() {
               key={index}
               className="group relative p-8 rounded-3xl transition-all duration-500 hover:-translate-y-2"
             >
-              <div className="absolute inset-0 bg-gradient-to-b from-white/[0.03] to-transparent rounded-3xl border border-white/5 group-hover:border-purple-500/30 transition-all duration-500 shadow-2xl" />
-              <div className="absolute inset-0 bg-gradient-to-tr from-purple-600/0 via-transparent to-pink-600/0 group-hover:from-purple-600/5 group-hover:to-pink-600/5 rounded-3xl transition-all duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-b from-white/[0.03] to-transparent rounded-3xl border border-white/5 group-hover:border-[#01a603]/30 transition-all duration-500 shadow-2xl" />
+              <div className="absolute inset-0 bg-gradient-to-tr from-[#01a603]/0 via-transparent to-[#b1ff8f]/0 group-hover:from-[#01a603]/5 group-hover:to-[#b1ff8f]/5 rounded-3xl transition-all duration-500" />
               <div className="relative z-10">
                 <div className="flex justify-between items-start mb-8">
-                  <div className="w-16 h-16 bg-white/5 rounded-2xl flex items-center justify-center text-4xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 border border-white/5 group-hover:bg-purple-600/10 group-hover:border-purple-500/20">
+                  <div className="w-16 h-16 bg-white/5 rounded-2xl flex items-center justify-center text-4xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 border border-white/5 group-hover:bg-[#01a603]/10 group-hover:border-[#01a603]/20">
                     {service.icon}
                   </div>
                   <div className="flex flex-col items-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
@@ -102,13 +102,13 @@ export default function ServicesSection() {
                     ))}
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4 group-hover:text-purple-400 transition-colors duration-300">
+                <h3 className="text-2xl font-bold mb-4 group-hover:text-[#01a603] transition-colors duration-300">
                   {service.title}
                 </h3>
                 <p className="text-gray-400 leading-relaxed mb-6 group-hover:text-gray-300 transition-colors duration-300">
                   {service.description}
                 </p>
-                <div className="flex items-center gap-2 text-purple-500 font-bold text-sm opacity-0 translate-x-[-10px] group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
+                <div className="flex items-center gap-2 text-[#01a603] font-bold text-sm opacity-0 translate-x-[-10px] group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300">
                   <span>Learn More</span>
                   <svg
                     className="w-4 h-4"
