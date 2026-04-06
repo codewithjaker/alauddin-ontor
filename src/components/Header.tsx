@@ -16,24 +16,6 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-xl py-4 border-b border-white/5 shadow-2xl">
       <div className="container mx-auto px-6 md:px-10 flex justify-between items-center">
         {/* Logo */}
-        {/* <Link href="#home" className="flex items-center gap-5 group h-8 md:h-11">
-          <div className="relative h-full aspect-square">
-            <svg viewBox="0 0 100 100" className="w-full h-full text-white fill-current transition-all duration-700 group-hover:scale-110">
-              <path d="M20 25 L85 25 L85 45 L65 45 L65 37 L38 37 L38 48 L20 48 Z" className="transition-colors group-hover:text-purple-400" />
-              <path d="M15 52 L15 75 L80 75 L80 52 L62 52 L62 63 L35 63 L35 52 Z" className="transition-colors group-hover:text-purple-500" />
-              <circle cx="50" cy="50" r="2" className="opacity-0 group-hover:opacity-100 fill-purple-400" />
-            </svg>
-          </div>
-          <div className="flex flex-col">
-            <span className="font-brand text-2xl md:text-3xl tracking-[0.1em] leading-none text-white font-black uppercase group-hover:tracking-[0.15em] transition-all">
-              SHISHIR
-            </span>
-            <span className="text-[8px] md:text-[9px] font-mono-tech font-black tracking-[0.7em] text-gray-500 uppercase group-hover:text-gray-300 transition-colors">
-              STUDIO & PRODUCTION
-            </span>
-          </div>
-        </Link> */}
-        {/* Logo */}
         <Link
           href="#home"
           className="flex items-center gap-5 group h-8 md:h-11"
@@ -51,7 +33,7 @@ export default function Header() {
               style={{ transitionDelay: `${300 + index * 100}ms` }}
             >
               <span className="relative z-10">{item}</span>
-              <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-purple-500 transition-all duration-500 group-hover:w-full" />
+              <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#01a603] transition-all duration-500 group-hover:w-full" />
             </Link>
           ))}
         </nav>
@@ -60,7 +42,7 @@ export default function Header() {
         <div className="flex items-center gap-4">
           <Link
             href="#contact"
-            className="hidden sm:flex font-mono-tech text-[9px] uppercase tracking-[0.5em] border border-white/10 px-6 md:px-8 py-3 hover:bg-white hover:text-black hover:border-white transition-all duration-700 items-center gap-3 group"
+            className="hidden sm:flex font-mono-tech text-[9px] uppercase tracking-[0.5em] border border-white/20 px-6 md:px-8 py-3 bg-transparent text-white hover:bg-[#01a603] hover:text-white hover:border-[#01a603] transition-all duration-700 items-center gap-3 group rounded-full"
           >
             <span className="opacity-40 group-hover:opacity-100">_</span>CONTACT
           </Link>
@@ -105,7 +87,7 @@ export default function Header() {
             key={item}
             href={`#${item.toLowerCase()}`}
             onClick={() => setIsOpen(false)}
-            className="font-brand text-3xl font-black text-white tracking-widest uppercase hover:text-purple-500 transition-colors"
+            className="font-brand text-3xl font-black text-white tracking-widest uppercase hover:text-[#01a603] transition-colors"
             style={{ transitionDelay: `${index * 100}ms` }}
           >
             {item}
@@ -114,7 +96,7 @@ export default function Header() {
         <Link
           href="#contact"
           onClick={() => setIsOpen(false)}
-          className="mt-8 px-10 py-4 bg-purple-600 text-white font-mono-tech text-xs tracking-[0.3em] font-black uppercase rounded-full"
+          className="mt-8 px-10 py-4 bg-[#01a603] text-white font-mono-tech text-xs tracking-[0.3em] font-black uppercase rounded-full hover:bg-[#01a603]/80 transition-all"
         >
           Get In Touch
         </Link>
