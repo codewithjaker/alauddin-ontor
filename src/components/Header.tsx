@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 const navItems = ["About", "Work", "Services", "Contact"];
 
@@ -15,7 +16,7 @@ export default function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-xl py-4 border-b border-white/5 shadow-2xl">
       <div className="container mx-auto px-6 md:px-10 flex justify-between items-center">
         {/* Logo */}
-        <Link href="#home" className="flex items-center gap-5 group h-8 md:h-11">
+        {/* <Link href="#home" className="flex items-center gap-5 group h-8 md:h-11">
           <div className="relative h-full aspect-square">
             <svg viewBox="0 0 100 100" className="w-full h-full text-white fill-current transition-all duration-700 group-hover:scale-110">
               <path d="M20 25 L85 25 L85 45 L65 45 L65 37 L38 37 L38 48 L20 48 Z" className="transition-colors group-hover:text-purple-400" />
@@ -31,6 +32,13 @@ export default function Header() {
               STUDIO & PRODUCTION
             </span>
           </div>
+        </Link> */}
+        {/* Logo */}
+        <Link
+          href="#home"
+          className="flex items-center gap-5 group h-8 md:h-11"
+        >
+          <Image src="logo.png" alt="Alauddin Ontor" width={250} height={100} />
         </Link>
 
         {/* Desktop Navigation */}
@@ -61,9 +69,24 @@ export default function Header() {
             className="lg:hidden z-[60] w-10 h-10 flex flex-col items-center justify-center gap-1.5 focus:outline-none"
             aria-label="Toggle Menu"
           >
-            <span className={cn("w-6 h-0.5 bg-white transition-all duration-300", isOpen && "rotate-45 translate-y-2")} />
-            <span className={cn("w-6 h-0.5 bg-white transition-all duration-300", isOpen && "opacity-0")} />
-            <span className={cn("w-6 h-0.5 bg-white transition-all duration-300", isOpen && "-rotate-45 -translate-y-2")} />
+            <span
+              className={cn(
+                "w-6 h-0.5 bg-white transition-all duration-300",
+                isOpen && "rotate-45 translate-y-2",
+              )}
+            />
+            <span
+              className={cn(
+                "w-6 h-0.5 bg-white transition-all duration-300",
+                isOpen && "opacity-0",
+              )}
+            />
+            <span
+              className={cn(
+                "w-6 h-0.5 bg-white transition-all duration-300",
+                isOpen && "-rotate-45 -translate-y-2",
+              )}
+            />
           </button>
         </div>
       </div>
@@ -72,7 +95,9 @@ export default function Header() {
       <div
         className={cn(
           "fixed inset-0 bg-black/95 backdrop-blur-2xl z-[55] flex flex-col items-center justify-center gap-8 transition-all duration-700 lg:hidden",
-          isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+          isOpen
+            ? "opacity-100 pointer-events-auto"
+            : "opacity-0 pointer-events-none",
         )}
       >
         {navItems.map((item, index) => (

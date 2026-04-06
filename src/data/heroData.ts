@@ -1,8 +1,8 @@
 // data/heroData.ts
 
 export const heroData = {
-  name: "Ebadul Islam",
-  title: "SHISHIR",
+  name: "Alauddin Ontor",
+  title: "Alauddin",
   tagline: "Professional Video Editor | 3+ Years Experience | Cinematic Storyteller",
   buttons: [
     {

@@ -18,7 +18,7 @@ export default function AboutSection() {
             <div className="relative aspect-[4/5] bg-neutral-900 rounded-lg overflow-hidden border border-white/5 shadow-2xl group">
               <Image
                 src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=2070&auto=format&fit=crop"
-                alt="Ebadul Islam Shishir"
+                alt="Alauddin Ontor"
                 fill
                 className="object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-1000 grayscale-[30%] group-hover:grayscale-0"
               />
